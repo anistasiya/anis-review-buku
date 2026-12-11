@@ -468,6 +468,16 @@ const daftarBuku = [
         gambar: "gambar/buku/leadership.jpg",
         teksReviewID:`Buku ini membahas prinsip-prinsip abadi untuk mengelola individu, tim, dan diri sendiri. Lewat pendekatan psikologi, Sebastian Page menunjukkan bahwa memimpin bukan hanya soal mengambil keputusan, tapi juga soal memahami manusia: emosi, motivasi, dan cara orang berpikir serta bekerja sama.<br><br>Aku suka banget konsep PERMA yang dijabarkan Sebastian Page secara rinci dan jelas: Positive Emotion (emosi positif), Engagement (keterlibatan), Relationships (hubungan yang bermakna), Meaning (makna), dan Accomplishment (pencapaian). Sebagai seorang pemimpin dalam organisasi, kita nggak hanya dituntut untuk membuat keputusan, tapi juga melibatkan empati — bagaimana kita bersikap, dan bagaimana kita bisa tetap berpikir positif saat terjadi sesuatu atau kemungkinan yang akan terjadi di masa depan. Buku ini juga mengingatkan bahwa seorang pemimpin harus terus adaptif dengan banyak tren saat ini.`,
         teksReviewEN:`This book explores timeless principles for managing individuals, teams, and yourself. Through a psychological lens, Sebastian Page shows that leading is not only about making decisions, but also about understanding people: their emotions, motivations, and the way they think and work together.<br><br>I really like the PERMA concept that Sebastian Page explains in such detail and clarity: Positive Emotion, Engagement, Relationships, Meaning, and Accomplishment. As a leader in an organization, we are not only expected to make decisions, but also to lead with empathy — how we behave, and how we can stay positive when things happen or when facing what might come in the future. This book also reminds us that a leader must keep adapting to the many trends of today.`
+},
+{   id: "as-long-as-the-lemon-trees-grow",
+        judul: "As Long as the Lemon Trees Grow",
+        penulis: "Zoulfa Katouh",
+        penerbit: "Mizan",
+        genreID: ["Fiksi"], genreEN:["Fiction"],
+        rating: "⭐ 4.9/5",
+        gambar: "gambar/buku/lemon.jpg",
+        teksReviewID:`Salama, seorang gadis yang baru lulus dari sekolah farmasi, terpaksa harus menjadi perawat dadakan akibat konflik di Suriah yang merenggut banyak korban, termasuk seluruh keluarganya. Hari demi hari dilalui dengan banyak ketegangan antara tentara pembebasan Suriah dengan pihak militer pemerintah. Salama juga harus mengatasi trauma masa lalunya yang selalu datang menghantui dirinya di mana pun. Di tengah situasi yang memanas, kisah cinta tak terduga antara Salama dan Kenan membuat Salama sekali lagi memiliki tujuan untuk hidup.<br><br>Cerita yang luar biasa, penuh plot twist tidak terduga di setiap babnya, konflik batin serta kisah cinta yang menguras air mata, menjadikan buku ini masuk list buku yang wajib dibaca sekali seumur hidup.`,
+        teksReviewEN:`Salama, a young woman who has just graduated from pharmacy school, is forced to become a makeshift nurse as the conflict in Syria claims countless lives, including her entire family. Each day is filled with tension between the Free Syrian Army and the government's military forces. Salama also has to face the trauma of her past, which haunts her wherever she goes. Amid the escalating situation, an unexpected love story between Salama and Kenan gives her a reason to live once again.<br><br>An extraordinary story, full of unexpected plot twists in every chapter — inner conflict and a love story that will move you to tears, making this a book everyone should read at least once in their lifetime.`
 }
 
 ];
@@ -701,8 +711,8 @@ const kamus = {
         statistikPenulis: "Penulis Berbeda",
         statistikPerGenre: "Per genre:",
         rajutanku:"Galeri Rajutanku🌸", rajut1:"Tulip Pastel🪷🌷", rajut2:"Koleksi rajutan bunga dengan warna-warna pastel yang ceria",
-        rajut3:"Tulip Biru💙", rajut4:"Koleksi rajutan bunga tulip bernuansa biru yang menenangkan.", rajut5:"Tulip Ungu🪻", rajut6:"Koleksi rajutan bunga tulip bernuansa ungu yang lembut.", rajut7:"Bunga Matahari🌻", rajut8:"Koleksi rajutan bunga matahari yang indah", rajut9:"Keychain Rajut😍" , rajut10:"Koleksi aksesoris gantungan kunci dan mini crochet",TeksFooter:"Hak Cipta &copy; 2026 Halaman Pribadi Anis. Dibuat dengan 💖 dan semangat belajar." , labelNama: "Nama (Boleh dikosongkan / Anonim):",placeholderNama: "Contoh: Penggemar Rahasia...", labelPesan: "Pesan / Saran:", placeholderPesan: "Tulis apresiasi atau ceritamu di sini", tombolKirim: "Kirim Pesan 💌",
-        Lihat1:"Lihat Detail 👀", Lihat2:"Lihat Detail 👀",Lihat3:"Lihat Detail 👀",Lihat4:"Lihat Detail 👀",Lihat5:"Lihat Detail 👀", judulTata: "Tata Si Tapir 🌸", subTata: "Cerpen - Ditulis oleh Anis", judulPerca: "Kain Perca Pembalut Luka 🌸", subPerca: "Cerpen - Ditulis oleh Anis", btnCerpen: "Baca Cerpen", KirimAnis: "Kirim Pesan untuk Anis 💐",
+        rajut3:"Tulip Biru💙", rajut4:"Koleksi rajutan bunga tulip bernuansa biru yang menenangkan.", rajut5:"Tulip Ungu🪻", rajut6:"Koleksi rajutan bunga tulip bernuansa ungu yang lembut.", rajut7:"Bunga Matahari🌻", rajut8:"Koleksi rajutan bunga matahari yang indah", rajut9:"Keychain Rajut😍" , rajut10:"Koleksi aksesoris gantungan kunci dan mini crochet", rajut11:"Keychain Character 🧸", rajut12:"Koleksi karakter rajut — dino dan kelinci yang gemas.",TeksFooter:"Hak Cipta &copy; 2026 Halaman Pribadi Anis. Dibuat dengan 💖 dan semangat belajar." , labelNama: "Nama (Boleh dikosongkan / Anonim):",placeholderNama: "Contoh: Penggemar Rahasia...", labelPesan: "Pesan / Saran:", placeholderPesan: "Tulis apresiasi atau ceritamu di sini", tombolKirim: "Kirim Pesan 💌",
+        Lihat1:"Lihat Detail 👀", Lihat2:"Lihat Detail 👀",Lihat3:"Lihat Detail 👀",Lihat4:"Lihat Detail 👀",Lihat5:"Lihat Detail 👀", Lihat6:"Lihat Detail 👀", judulTata: "Tata Si Tapir 🌸", subTata: "Cerpen - Ditulis oleh Anis", judulPerca: "Kain Perca Pembalut Luka 🌸", subPerca: "Cerpen - Ditulis oleh Anis", btnCerpen: "Baca Cerpen", KirimAnis: "Kirim Pesan untuk Anis 💐",
     },
     en: {
         navAbout:"About Me", navReview: "Book Reviews", navRajutan: "Crochet Gallery", navTulisan: "My Writings", navKontak : "Contact",
@@ -724,8 +734,8 @@ const kamus = {
         statistikRating: "Average Rating",
         statistikPenulis: "Different Authors",
         statistikPerGenre: "By genre:",
-        rajutanku:"My Crochet Gallery🌸", rajut1:"Floral Tulips🪷🌷" , rajut2:"Handmade Pink and floral Crochet Collection", rajut3:"Blue Tulips💙",rajut4:"Handmade Charming Blue Crochet Collections", rajut5:"Purple Tulips🪻", rajut6:"Handmade beautiful purple collections", rajut7:"Sunflowers and yellow tone🌻" , rajut8:"A Radiant Collection of Crocheted Sunflowers", rajut9:"Keychain Crochet😍",rajut10:"Cute Mini Crochet & Keychain Accessories",TeksFooter:"Copyright © 2026 Anis's Personal Page. Crafted with 💖 and a love for learning.",
-        Lihat1:"Show More 👀", Lihat2:"Show More 👀",Lihat3:"Show More 👀",Lihat4:"Show More 👀",Lihat5:"Show More 👀", judulTata: "Tata the Tapir 🌸", subTata: "Short Story - Written by Anis", judulPerca: "Patchwork of Healing 🌸", subPerca: "Short Story - Written by Anis", btnCerpen: "Read Story", labelNama: "Name (Optional / Anonymous):", placeholderNama: "e.g., Secret Admirer...", labelPesan: "Message / Suggestion:", placeholderPesan: "Write your appreciation or story here...", tombolKirim: "Send Message 💌", KirimAnis: "Send a Message to Anis 💐",
+        rajutanku:"My Crochet Gallery🌸", rajut1:"Floral Tulips🪷🌷" , rajut2:"Handmade Pink and floral Crochet Collection", rajut3:"Blue Tulips💙",rajut4:"Handmade Charming Blue Crochet Collections", rajut5:"Purple Tulips🪻", rajut6:"Handmade beautiful purple collections", rajut7:"Sunflowers and yellow tone🌻" , rajut8:"A Radiant Collection of Crocheted Sunflowers", rajut9:"Keychain Crochet😍",rajut10:"Cute Mini Crochet & Keychain Accessories", rajut11:"Character Keychains 🧸", rajut12:"My first crochet characters — a dino and a bunny, cute little keychains.",TeksFooter:"Copyright © 2026 Anis's Personal Page. Crafted with 💖 and a love for learning.",
+        Lihat1:"Show More 👀", Lihat2:"Show More 👀",Lihat3:"Show More 👀",Lihat4:"Show More 👀",Lihat5:"Show More 👀", Lihat6:"Show More 👀", judulTata: "Tata the Tapir 🌸", subTata: "Short Story - Written by Anis", judulPerca: "Patchwork of Healing 🌸", subPerca: "Short Story - Written by Anis", btnCerpen: "Read Story", labelNama: "Name (Optional / Anonymous):", placeholderNama: "e.g., Secret Admirer...", labelPesan: "Message / Suggestion:", placeholderPesan: "Write your appreciation or story here...", tombolKirim: "Send Message 💌", KirimAnis: "Send a Message to Anis 💐",
     }
 };
 
@@ -831,12 +841,15 @@ function ubahBahasa() {
     document.getElementById("rajut8").innerText = kamus[bahasaSekarang].rajut8;
     document.getElementById("rajut9").innerText = kamus[bahasaSekarang].rajut9;
     document.getElementById("rajut10").innerText = kamus[bahasaSekarang].rajut10;
+    document.getElementById("rajut11").innerText = kamus[bahasaSekarang].rajut11;
+    document.getElementById("rajut12").innerText = kamus[bahasaSekarang].rajut12;
     document.getElementById("teks-footer").innerText = kamus[bahasaSekarang].TeksFooter;
     document.getElementById("lihat1").innerText = kamus[bahasaSekarang].Lihat1;
     document.getElementById("lihat2").innerText = kamus[bahasaSekarang].Lihat2;
     document.getElementById("lihat3").innerText = kamus[bahasaSekarang].Lihat3;
     document.getElementById("lihat4").innerText = kamus[bahasaSekarang].Lihat4;
     document.getElementById("lihat5").innerText = kamus[bahasaSekarang].Lihat5;
+    document.getElementById("lihat6").innerText = kamus[bahasaSekarang].Lihat6;
     document.getElementById("judul-tata").innerText = kamus[bahasaSekarang].judulTata;
     document.getElementById("sub-tata").innerText = kamus[bahasaSekarang].subTata;
     document.getElementById("btn-tata").innerText = kamus[bahasaSekarang].btnCerpen;
